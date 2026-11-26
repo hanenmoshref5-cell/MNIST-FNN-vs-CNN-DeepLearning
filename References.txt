@@ -1,0 +1,20 @@
+1. TensorFlow Documentation
+https://www.tensorflow.org/
+
+2. Keras Documentation
+https://keras.io/
+
+3. MNIST Dataset
+https://www.tensorflow.org/api_docs/python/tf/keras/datasets/mnist
+
+4. Pillow Documentation
+https://pillow.readthedocs.io/
+
+5. NumPy Documentation
+https://numpy.org/
+
+6. Matplotlib Documentation
+https://matplotlib.org/
+
+7. Pandas Documentation
+https://pandas.pydata.org/

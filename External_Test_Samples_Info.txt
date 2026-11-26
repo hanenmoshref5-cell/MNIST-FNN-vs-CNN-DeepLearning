@@ -1,0 +1,9 @@
+## External Testing Samples Information
+
+The external testing samples used in this project were not taken from the original training or testing dataset.
+
+These images were generated synthetically using Python libraries outside the dataset, specifically the (**Pillow**) library. A Python script was used to create new handwritten digit images by drawing digit characters on blank grayscale images with a size of (**28×28**) pixels.
+
+The generated samples were used to evaluate the ability of the final model (**Final Improved CNN**) to recognize new unseen images that were not included during the training process.
+
+The generated digits were preprocessed using the same preprocessing steps applied to the original dataset, including normalization and reshaping, before being provided to the trained model for prediction.
