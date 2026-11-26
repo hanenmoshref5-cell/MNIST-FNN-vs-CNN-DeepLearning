@@ -1,4 +1,4 @@
-# MNIST — FNN vs CNN (Deep Learning Project) 🔢
+# MNIST — FNN vs CNN (Deep Learning Project) 
 
 مشروع تعلم عميق (Deep Learning) لتصنيف الأرقام المكتوبة بخط اليد (Handwritten Digit Classification) باستخدام بيانات **MNIST**، مع بناء ومقارنة عدة معماريات شبكات عصبية بالتدريج وصولًا لأفضل نموذج.
 
